@@ -114,6 +114,7 @@ A curated archive of my personal solutions to algorithmic problems on LeetCode, 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0067-add-binary) |
+| [0190-reverse-bits](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0190-reverse-bits) |
 ## Simulation
 |  |
 | ------- |
@@ -140,4 +141,8 @@ A curated archive of my personal solutions to algorithmic problems on LeetCode, 
 |  |
 | ------- |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0190-reverse-bits](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0190-reverse-bits) |
 <!---LeetCode Topics End-->
