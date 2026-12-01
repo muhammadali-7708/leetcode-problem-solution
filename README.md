@@ -39,6 +39,7 @@ A curated archive of my personal solutions to algorithmic problems on LeetCode, 
 ## Two Pointers
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0344-reverse-string) |
 ## String
@@ -53,6 +54,7 @@ A curated archive of my personal solutions to algorithmic problems on LeetCode, 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0035-search-insert-position) |
+| [0088-merge-sorted-array](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0088-merge-sorted-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/1352-product-of-the-last-k-numbers) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3934-smallest-unique-subarray](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/3934-smallest-unique-subarray) |
@@ -136,6 +138,7 @@ A curated archive of my personal solutions to algorithmic problems on LeetCode, 
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0088-merge-sorted-array) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Heap (Priority Queue)
 |  |
