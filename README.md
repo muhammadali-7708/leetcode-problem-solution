@@ -55,6 +55,7 @@ A curated archive of my personal solutions to algorithmic problems on LeetCode, 
 | ------- |
 | [0035-search-insert-position](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0035-search-insert-position) |
 | [0088-merge-sorted-array](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0217-contains-duplicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/1352-product-of-the-last-k-numbers) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -100,6 +101,7 @@ A curated archive of my personal solutions to algorithmic problems on LeetCode, 
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0217-contains-duplicate) |
 | [3934-smallest-unique-subarray](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/3934-smallest-unique-subarray) |
 ## Rolling Hash
@@ -141,6 +143,7 @@ A curated archive of my personal solutions to algorithmic problems on LeetCode, 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0217-contains-duplicate) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Heap (Priority Queue)
@@ -150,5 +153,14 @@ A curated archive of my personal solutions to algorithmic problems on LeetCode, 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0190-reverse-bits) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
