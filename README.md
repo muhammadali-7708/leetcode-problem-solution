@@ -72,6 +72,7 @@ A curated archive of my personal solutions to algorithmic problems on LeetCode, 
 | ------- |
 | [0067-add-binary](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0070-climbing-stairs) |
+| [0263-ugly-number](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0263-ugly-number) |
 | [1352-product-of-the-last-k-numbers](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/1352-product-of-the-last-k-numbers) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Design
