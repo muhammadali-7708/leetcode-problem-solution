@@ -41,6 +41,7 @@ A curated archive of my personal solutions to algorithmic problems on LeetCode, 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0125-valid-palindrome) |
+| [0283-move-zeroes](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0344-reverse-string) |
 ## String
 |  |
@@ -57,6 +58,7 @@ A curated archive of my personal solutions to algorithmic problems on LeetCode, 
 | [0088-merge-sorted-array](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0217-contains-duplicate) |
+| [0283-move-zeroes](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0283-move-zeroes) |
 | [1352-product-of-the-last-k-numbers](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/1352-product-of-the-last-k-numbers) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3934-smallest-unique-subarray](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/3934-smallest-unique-subarray) |
