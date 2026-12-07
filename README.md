@@ -39,6 +39,7 @@ A curated archive of my personal solutions to algorithmic problems on LeetCode, 
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0283-move-zeroes) |
@@ -54,6 +55,7 @@ A curated archive of my personal solutions to algorithmic problems on LeetCode, 
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0035-search-insert-position) |
 | [0088-merge-sorted-array](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0169-majority-element) |
