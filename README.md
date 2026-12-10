@@ -126,6 +126,7 @@ A curated archive of my personal solutions to algorithmic problems on LeetCode, 
 | ------- |
 | [0067-add-binary](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0067-add-binary) |
 | [0190-reverse-bits](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0190-reverse-bits) |
+| [0338-counting-bits](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0338-counting-bits) |
 ## Simulation
 |  |
 | ------- |
@@ -134,6 +135,7 @@ A curated archive of my personal solutions to algorithmic problems on LeetCode, 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0070-climbing-stairs) |
+| [0338-counting-bits](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0338-counting-bits) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Greedy
 |  |
