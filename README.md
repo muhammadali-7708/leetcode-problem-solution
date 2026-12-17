@@ -126,6 +126,7 @@ A curated archive of my personal solutions to algorithmic problems on LeetCode, 
 | ------- |
 | [0067-add-binary](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0067-add-binary) |
 | [0190-reverse-bits](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0190-reverse-bits) |
+| [0191-number-of-1-bits](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0191-number-of-1-bits) |
 | [0338-counting-bits](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0338-counting-bits) |
 ## Simulation
 |  |
@@ -162,6 +163,7 @@ A curated archive of my personal solutions to algorithmic problems on LeetCode, 
 | ------- |
 | [0169-majority-element](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0190-reverse-bits) |
+| [0191-number-of-1-bits](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0191-number-of-1-bits) |
 ## Counting
 |  |
 | ------- |
