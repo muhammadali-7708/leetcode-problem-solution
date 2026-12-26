@@ -1,0 +1,4 @@
+# Write your MySQL query statement below
+SELECT p.FIRSTNAME, p.LASTNAME, a.CITY, a.STATE
+FROM PERSON p LEFT JOIN ADDRESS a
+ON p.PERSONID =  a.PERSONID
