@@ -1,23 +1,52 @@
 # 🧩 LeetCode Practice & Solutions
 
-[![LeetCode Profile](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/)
-[![Languages](https://img.shields.io/badge/Languages-C++_%7C_Python-00599C?style=for-the-badge&logo=python&logoColor=white)](https://leetcode.com/)
-[![Problems Solved](https://img.shields.io/badge/Solved-28-brightgreen?style=for-the-badge)](#problem-index)
+[![LeetCode Profile](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Mohammad_Ali_Arnain/)
 
 A curated archive of my personal solutions to algorithmic problems on LeetCode, written in both **C++** and **Python**. Each entry includes clean code and direct links to the problem description.
 
 ---
 
-## 📊 Progress Overview
+## 👨‍💻 My LeetCode Profile
 
-| Difficulty | Solved | Target |
-| :--- | :---: | :---: |
-| 🟢 Easy | 23 | 50 |
-| 🟡 Medium | 4 | 50 |
-| 🔴 Hard | 1 | 10 |
-| **Total** | **28** | **110** |
+<div align="center">
+
+<a href="https://leetcode.com/u/Mohammad_Ali_Arnain/">
+  <img src="https://leetcard.jacoblin.cool/Mohammad_Ali_Arnain?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" />
+</a>
+
+<br/>
+
+<a href="https://leetcode.com/u/Mohammad_Ali_Arnain/">
+  <img src="https://img.shields.io/badge/Visit_My_LeetCode_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile" />
+</a>
+
+</div>
 
 ---
+
+## 📊 Progress Overview
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Total_Solved-40_/_110-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+<img src="https://img.shields.io/badge/Easy-35-brightgreen?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Medium-4-orange?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Hard-1-red?style=for-the-badge" />
+
+</div>
+
+<br/>
+
+| Difficulty | Solved | Target | Progress |
+| :--- | :---: | :---: | :--- |
+| 🟢 **Easy** | **35** | 50 | `█████████████████░░░░░░░` **70%** |
+| 🟡 **Medium** | **4** | 50 | `██░░░░░░░░░░░░░░░░░░░░░░` **8%** |
+| 🔴 **Hard** | **1** | 10 | `██░░░░░░░░░░░░░░░░░░░░░░` **10%** |
+| 🏆 **Total** | **40** | **110** | `█████████░░░░░░░░░░░░░░░` **36%** |
+
+<div align="center">
+
+
 
 ## 📑 Problem Index
 
@@ -34,6 +63,8 @@ A curated archive of my personal solutions to algorithmic problems on LeetCode, 
 
 
 ---
+
+
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Two Pointers
