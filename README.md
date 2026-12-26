@@ -172,4 +172,8 @@ A curated archive of my personal solutions to algorithmic problems on LeetCode, 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0169-majority-element) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/muhammadali-7708/leetcode-problem-solution/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
